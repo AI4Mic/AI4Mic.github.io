@@ -293,8 +293,8 @@ details p { margin: 0.6rem 0 0; max-width: 44rem; }
 .logo-row img[src$="wellcome.svg"] { height: 2.6rem; }
 .logo-row img[src$="czi.svg"] { height: 3rem; }
 .logo-row img[src$="cob.png"] { height: 3rem; }
-/* These two files are white-on-transparent versions; flatten them to black */
-.logo-row img[src$="uct.svg"], .logo-row img[src$="nimsb.svg"] { filter: brightness(0); opacity: 0.75; }
+/* White-on-transparent file; flatten it to black */
+.logo-row img[src$="nimsb.svg"] { filter: brightness(0); opacity: 0.75; }
 
 /* ---- Visual polish (2026-11-24) ---- */
 
