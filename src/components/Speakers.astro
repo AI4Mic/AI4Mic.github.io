@@ -7,8 +7,10 @@ interface Props {
 }
 const { speakers, teams } = Astro.props;
 const people = new Map(teams.flatMap((t) => t.people.map((p) => [p.name, { ...p, institution: t.institution }] as const)));
+// Alphabetical by surname (last word of the name).
+const surname = (n: string) => n.trim().split(/\s+/).pop()!;
 const resolve = (list: SpeakerEntry[]) =>
-  list.map((s) => {
+  [...list].sort((a, b) => surname(a.name).localeCompare(surname(b.name), 'en')).map((s) => {
     const p = people.get(s.name);
     if (!p && !s.institution) throw new Error(`speakers.yaml: ${s.name} is not in organisers.yaml and has no institution`);
     return { ...p, ...s, institution: s.institution ?? p!.institution };
