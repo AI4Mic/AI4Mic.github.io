@@ -283,8 +283,18 @@ details p { margin: 0.6rem 0 0; max-width: 44rem; }
 .logo-row { margin-bottom: 2rem; }
 .logo-row h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem; }
 .logo-row ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem 2.8rem; }
-.logo-row img { height: 3rem; width: auto; max-width: 13rem; object-fit: contain; filter: brightness(0); opacity: 0.75; transition: opacity 0.15s; }
+.logo-row img { height: 3rem; width: auto; max-width: 13rem; object-fit: contain; filter: grayscale(1); opacity: 0.85; transition: opacity 0.15s; }
 .logo-row a:hover img { opacity: 1; }
+/* Logos differ in aspect ratio and ink weight; one shared height makes wide ones huge and tall ones tiny. Heights tuned by eye for equal visual weight. */
+.logo-row img[src$="uct.svg"] { height: 1.9rem; }
+.logo-row img[src$="itqb.svg"] { height: 1.75rem; }
+.logo-row img[src$="nimsb.svg"] { height: 2.3rem; }
+.logo-row img[src$="abo.svg"] { height: 3.8rem; }
+.logo-row img[src$="wellcome.svg"] { height: 2.6rem; }
+.logo-row img[src$="czi.svg"] { height: 3rem; }
+.logo-row img[src$="cob.png"] { height: 3rem; }
+/* These two files are white-on-transparent versions; flatten them to black */
+.logo-row img[src$="uct.svg"], .logo-row img[src$="nimsb.svg"] { filter: brightness(0); opacity: 0.75; }
 
 /* ---- Visual polish (2026-11-24) ---- */
 
