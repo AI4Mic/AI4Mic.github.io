@@ -25,6 +25,7 @@ const event = defineCollection({
       campus: z.string(),
       map: z.string(),
     }),
+    photos: z.array(z.object({ src: z.string(), alt: z.string(), caption: z.string(), credit: z.string(), license: z.string(), url: z.string() })),
     contact: z.string(),
     format: z.string(),
     intro: z.string(),

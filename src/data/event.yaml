@@ -14,6 +14,38 @@ venue:
   url: https://www.uct.ac.za/
   campus: "The workshop takes place on the University of Cape Town's Faculty of Health Sciences campus, in Observatory, Cape Town."
   map: https://maps.app.goo.gl/zFoWTTRRuws6PNu59
+# Photos from Wikimedia Commons, shown above the venue section; credits are required by their licences.
+photos:
+  - src: /venue/uct.jpg
+    alt: University of Cape Town upper campus below Devil's Peak
+    caption: University of Cape Town
+    credit: Adrian Frith
+    license: CC BY-SA 3.0
+    url: https://commons.wikimedia.org/wiki/File:UCT_Upper_Campus_landscape_view.jpg
+  - src: /venue/table-mountain.jpg
+    alt: Table Mountain above the city of Cape Town
+    caption: Table Mountain
+    credit: Ad Meskens
+    license: CC BY-SA 4.0
+    url: https://commons.wikimedia.org/wiki/File:Cape_Town_Table_Mountain_11.jpg
+  - src: /venue/waterfront.jpg
+    alt: Boats in Cape Town harbour with Table Mountain behind
+    caption: V&A Waterfront
+    credit: HPBotha
+    license: CC0
+    url: https://commons.wikimedia.org/wiki/File:Cape-town-port-boats.jpg
+  - src: /venue/lions-head.jpg
+    alt: Paragliders over Lion's Head, Cape Town
+    caption: Lion's Head
+    credit: Matti Blume
+    license: CC BY-SA 4.0
+    url: https://commons.wikimedia.org/wiki/File:Paragliding,_Cape_Town_(P1050339).jpg
+  - src: /venue/boulders-beach.jpg
+    alt: Penguins on Boulders Beach, Cape Town
+    caption: Boulders Beach
+    credit: Matti Blume
+    license: CC BY-SA 4.0
+    url: https://commons.wikimedia.org/wiki/File:Boulders_Beach,_Cape_Town_(P1050572).jpg
 contact: kristy.winkler@uct.ac.za
 format: "Three days of in-person practicals at the University of Cape Town, with talks streamed online."
 intro: >-
@@ -30,7 +62,7 @@ applications:
   opens: 2026-12-01
   closes: 2027-01-15
   url: "https://forms.gle/sxMaBND5eCUFKEjKA"
-  text: "Applications are submitted through our online form. Before you begin, please have the following ready:"
+  text: "We have 16 places for in-person participants and 16 for online participants. Places are awarded through competitive selection. Applications are submitted through our online form. Before you begin, please have the following ready:"
   needs:
     - A CV
     - One representative microscopy image from your own work
@@ -67,6 +99,7 @@ fees:
       tableC: 20
   notes:
     - The in-person registration fee includes lunches and dinners throughout the workshop, all workshop materials, and access to computers for the practical sessions.
+    - Payment details are sent with the offer of a place.
     - The online registration fee includes live access to the talks, the practical session materials, and online support from faculty at designated times.
     - 'The Table C rate applies to in-person participants currently working in a country listed in Table C ("Developing economies by region") of the statistical annex of the United Nations <em>World Economic Situation and Prospects 2022</em> report. The <a href="https://www.un.org/development/desa/dpad/wp-content/uploads/sites/45/WESP2022_ANNEX.pdf" rel="noopener">full list of countries</a> is in the annex.'
 fellowships:
@@ -77,11 +110,11 @@ fellowships:
     from African countries.
   tiers:
     - name: Full fellowships
-      text: cover travel, accommodation and a registration fee waiver.
+      text: "four available, covering travel, accommodation and a registration fee waiver."
     - name: Partial fellowships
-      text: cover accommodation and a registration fee waiver.
+      text: "four available, covering accommodation and a registration fee waiver."
     - name: Online fellowships
-      text: cover an online registration fee waiver.
+      text: "eight available, covering the online registration fee."
   notes:
     - Full fellowships are the most competitive. Fellowships do not cover visa fees.
     - Applicants based in Cape Town are eligible for a registration fee waiver only, without travel or accommodation support.
