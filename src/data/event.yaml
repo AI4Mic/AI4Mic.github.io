@@ -62,7 +62,7 @@ applications:
   opens: 2026-12-01
   closes: 2027-01-15
   url: "https://forms.gle/sxMaBND5eCUFKEjKA"
-  text: "We have 16 places for in-person participants and 16 for online participants. Places are awarded through competitive selection. Applications are submitted through our online form. Before you begin, please have the following ready:"
+  text: "We have 16 places for in-person participants and 16 for online participants. Places are awarded through competitive selection. Applicants should be doctoral students or more senior researchers, with microscopy central to their research. Applications are submitted through our online form. Before you begin, please have the following ready:"
   needs:
     - A CV
     - One representative microscopy image from your own work
@@ -77,7 +77,7 @@ learn:
   - title: Deep learning in the browser
     text: Train and apply models with ZeroCostDL4Mic notebooks on Google Colab, with no installation.
   - title: Reproducible training
-    text: Run the same notebooks in containers with DL4MicEverywhere, on a laptop, a workstation or a cluster.
+    text: After the workshop, run the same notebooks in containers with DL4MicEverywhere on your own computer, workstation or cluster.
   - title: Segmentation of cells and nuclei
     text: Segment microscopy images with StarDist and U-Net, in Fiji and in Python.
   - title: Trusting the result
@@ -129,7 +129,7 @@ travel:
 accessibility: >-
   We want everyone to be able to take part fully in the workshop. If you
   have accessibility requirements, including mobility, dietary or other
-  needs, tell us when you apply or by email, and we will do our best to
+  needs, email Kristy Winkler (kristy.winkler@uct.ac.za), and we will do our best to
   accommodate them.
 cancellation:
   - name: Self-funded participants
@@ -146,7 +146,7 @@ online:
     - title: Help during the practicals
       text: A chat room connects online participants during the practicals, and a tutor runs a 45-minute video help call each afternoon.
     - title: Your own data, after the workshop
-      text: Two to three weeks after the workshop, online participants can book a 30-minute one-to-one session on their own data.
+      text: Two to three weeks after the workshop, a limited number of 30-minute one-to-one sessions on their own data are available to online participants.
 funders:
   - name: Wellcome
     url: https://wellcome.org/

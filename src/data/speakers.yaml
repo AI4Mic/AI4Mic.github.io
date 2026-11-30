@@ -20,6 +20,11 @@ invited:
     talk: "Seeing more with less: AI-enhanced microscopy for gentle live-cell imaging"
   - name: Estibaliz Gómez-de-Mariscal
     talk: "From masks to measurements: deepImageJ, Fiji post-processing, plots and tests"
+  - name: Rensu Theart
+    institution: Stellenbosch University
+    url: https://rensu.co.za/
+    photo: /people/rensu-theart.jpg
+    talk: Title to be confirmed
 # Local faculty (UCT hosts).
 faculty:
   - name: Caron Jacobs

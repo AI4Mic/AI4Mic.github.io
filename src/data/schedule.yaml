@@ -61,10 +61,10 @@ days:
     sessions:
       - time: "09:00–09:15"
         session: "Hands-on primer 4: ground truth and metrics (precision and recall, IoU, F1)"
-        lead: "Bruno Saraiva"
+        lead: "Bruno M. Saraiva"
       - time: "09:15–11:00"
         session: "Hands-on 4: annotate ground truth in napari, score the Day 1 StarDist masks, find where they fail"
-        lead: "Bruno Saraiva"
+        lead: "Bruno M. Saraiva"
       - time: "11:00–11:30"
         session: "Coffee"
       - time: "11:30–12:30"
