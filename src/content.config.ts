@@ -11,6 +11,7 @@ const event = defineCollection({
   }),
   schema: z.object({
     shortName: z.string(),
+    hashtag: z.string(),
     title: z.string(),
     subtitle: z.string(),
     start: z.coerce.date(),
